@@ -1,0 +1,43 @@
+/* ==========================================================================
+   FONTS.CSS
+   Font imports happen exactly once here (previously duplicated 2x in the
+   original stylesheet). Typography scale tokens live alongside so every
+   page pulls font-family/size/weight from one place.
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@1,400..600&display=swap');
+
+:root {
+  --font-primary: 'Poppins', sans-serif;
+  --font-heading: 'Segoe UI', Arial, sans-serif;
+  --font-script: 'Playfair Display', serif;
+
+  --fw-300: 300;
+  --fw-400: 400;
+  --fw-500: 500;
+  --fw-600: 600;
+  --fw-700: 700;
+  --fw-800: 800;
+
+  --fs-11: 11px;
+  --fs-12: 12px;
+  --fs-13: 13px;
+  --fs-14: 14px;
+  --fs-15: 15px;
+  --fs-16: 16px;
+  --fs-18: 18px;
+  --fs-20: 20px;
+  --fs-22: 22px;
+  --fs-24: 24px;
+  --fs-30: 30px;
+  --fs-32: 32px;
+  --fs-36: 36px;
+  --fs-38: 38px;
+  --fs-40: 40px;
+  --fs-42: 42px;
+  --fs-48: 48px;
+}
+
+body {
+  font-family: var(--font-primary);
+}

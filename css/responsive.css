@@ -1,0 +1,43 @@
+/* ==========================================================================
+   RESPONSIVE.CSS
+   Global, cross-page responsive helpers only. Section-specific breakpoints
+   (hero, services, pricing, footer, etc.) intentionally stay inside their
+   own stylesheet right next to the rules they adjust — this keeps each
+   component's mobile/tablet/desktop behaviour easy to find and change
+   without hunting through a second giant media-query file. See:
+     css/header.css   -> desktop nav vs. mobile hamburger drawer
+     css/home.css      -> per-section grid collapsing (3 cols -> 2 -> 1, etc.)
+     css/footer.css    -> footer grid collapsing
+
+   Utilities below are safe additions available for any page/component.
+   ========================================================================== */
+
+/* Standard breakpoint reference (for documentation — CSS has no native
+   variables for media query breakpoints, so these are noted here):
+   Desktop:      > 1100px
+   Tablet:       769px – 1100px
+   Large mobile: 481px – 768px
+   Small mobile: <= 480px
+*/
+
+.hide-mobile {
+  display: initial;
+}
+
+.hide-desktop {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .hide-mobile {
+    display: none !important;
+  }
+  .hide-desktop {
+    display: initial !important;
+  }
+}
+
+/* Prevents horizontal scroll caused by any full-bleed decorative element */
+html {
+  overflow-x: hidden;
+}

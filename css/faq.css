@@ -1,0 +1,14 @@
+/* ==========================================================================
+   FAQ.CSS
+   Page-specific styles for faq.html ONLY.
+
+   This project's source material only included fully-built content for
+   the Home page (index.html) -- the Services/Pricing/FAQ/Contact *sections*
+   you supplied are Home-page sections and already live in css/home.css.
+
+   This file is intentionally left as a clean starting point for the
+   dedicated faq.html page. Build its sections the same way Home was
+   built: reuse css/buttons.css and css/cards.css for buttons/cards, use
+   css/common.css utilities, and only put this page unique layout rules
+   here so nothing is duplicated.
+   ========================================================================== */

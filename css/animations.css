@@ -1,0 +1,60 @@
+/* ==========================================================================
+   ANIMATIONS.CSS
+   Scroll-reveal animation classes, driven by js/animation.js using
+   IntersectionObserver. Add any of these classes to an element in the
+   page HTML and it will animate in the first time it scrolls into view.
+
+   None of these classes are applied to existing elements by default, so
+   adding this file changes nothing visually until you opt an element in
+   — this guarantees the current look stays 100% identical while giving
+   you the animation system ready to use.
+
+   Usage:
+     <div class="fade-up">...</div>
+     <div class="fade-left" style="--delay: 0.15s">...</div>
+   ========================================================================== */
+
+.fade-up,
+.fade-left,
+.fade-right,
+.zoom-in {
+  opacity: 0;
+  transition: opacity 0.6s ease var(--delay, 0s), transform 0.6s ease var(--delay, 0s);
+  will-change: opacity, transform;
+}
+
+.fade-up {
+  transform: translateY(30px);
+}
+
+.fade-left {
+  transform: translateX(-30px);
+}
+
+.fade-right {
+  transform: translateX(30px);
+}
+
+.zoom-in {
+  transform: scale(0.92);
+}
+
+.fade-up.in-view,
+.fade-left.in-view,
+.fade-right.in-view,
+.zoom-in.in-view {
+  opacity: 1;
+  transform: none;
+}
+
+/* Respect users who prefer less motion */
+@media (prefers-reduced-motion: reduce) {
+  .fade-up,
+  .fade-left,
+  .fade-right,
+  .zoom-in {
+    transition: none;
+    opacity: 1;
+    transform: none;
+  }
+}

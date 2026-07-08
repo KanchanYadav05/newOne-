@@ -1,0 +1,8 @@
+/* ==========================================================================
+   BLOG.CSS
+   Page-specific styles for blog.html ONLY.
+
+   Reuse css/buttons.css and css/cards.css (a blog post grid can reuse the
+   .service-card pattern for post previews) and only add unique layout
+   rules here so nothing is duplicated.
+   ========================================================================== */

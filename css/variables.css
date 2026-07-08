@@ -1,0 +1,119 @@
+/* ==========================================================================
+   VARIABLES.CSS
+   Single source of truth for every reusable design token in the project.
+   Nothing in the component/page CSS files should hardcode a brand color,
+   radius, shadow, or transition value that is defined here.
+   ========================================================================== */
+
+:root {
+  /* ---------- Brand Colors ---------- */
+  --primary: #cc0000;              /* main brand red — buttons, links, accents on light sections */
+  --primary-dark: #a30000;         /* hover state for --primary */
+  --primary-alt: #d11a1a;          /* header / footer / logo accent red */
+  --primary-alt-hover: #990505;    /* hover state used on the header CTA button */
+  --primary-alt-hover-2: #b01414;  /* hover state used on the footer newsletter button */
+  --secondary: #111111;            /* near-black used for headings */
+  --accent: #cc0000;               /* alias kept for semantic clarity in markup/comments */
+
+  /* ---------- Neutrals / Text ---------- */
+  --white: #ffffff;
+  --black: #111111;
+  --text-primary: #111111;         /* headings */
+  --text-secondary: #555555;       /* body copy / descriptions */
+  --text-muted: #666666;           /* card copy, subtitles */
+  --text-light: #777777;           /* small meta text */
+  --text-faint: #999999;           /* faintest labels (accordion arrows, logos) */
+  --text-dark-alt: #333333;        /* nav links, form labels */
+  --text-mid: #444444;             /* hero badge / feature text */
+
+  /* ---------- Backgrounds ---------- */
+  --bg-page: #fafafa;
+  --bg-body: #f8f9fa;
+  --bg-section-alt: #fafbfe;       /* alternating light-grey section background */
+  --bg-white: #ffffff;
+  --bg-icon-soft: #fff4f4;         /* soft red circle icon backgrounds */
+  --bg-icon-soft-2: #fff0f0;
+
+  /* ---------- Borders ---------- */
+  --border: #eaeaea;
+  --border-light: #f0f0f0;
+  --border-lighter: #f3f4f6;
+  --border-lighter-2: #f1f3f7;
+  --border-lighter-3: #eef0f4;
+  --border-input: #e2e8f0;
+  --border-divider: #ececec;
+  --border-strong: #dddddd;
+  --border-soft: #eeeeee;
+
+  /* ---------- Status Colors (reserved for future use / form validation) ---------- */
+  --success: #16a34a;
+  --danger: #dc2626;
+  --warning: #f59e0b;
+  --info: #2563eb;
+
+  /* ---------- Footer (dark section) Palette ---------- */
+  --footer-bg: #050914;
+  --footer-bg-darker: #03060e;
+  --footer-input-bg: #0b101d;
+  --footer-border: #131926;
+  --footer-border-2: #1a233a;
+  --footer-text: #b0b5c0;
+
+  /* ---------- Misc Accent Colors ---------- */
+  --rating-green: #00b67a;
+  --rating-yellow: #ffb600;
+  --google-blue: #4285f4;
+  --avatar-bg: #f4f5f9;
+  --avatar-border: #e1e4eb;
+  --strip-logo-muted: #cccccc;
+
+  /* ---------- One-off colors kept as named tokens for completeness ---------- */
+  --primary-header-btn: #bd0909;   /* header "Get a Free Quote" button (slightly different red in the original design) */
+  --text-heading-alt: #222222;     /* btn-secondary text, partner-logo text, stat-text */
+  --bg-hover-light: #f8f8f8;       /* btn-secondary hover background */
+  --border-hover: #bbbbbb;         /* btn-secondary hover border */
+  --icon-muted: #aaaaaa;           /* form input icon color */
+  --border-dash-light: #ffcccc;    /* process step dashed connector */
+  --bg-sidebar: #f0f2f5;           /* FAQ sidebar card border */
+
+  /* ---------- Border Radius ---------- */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 10px;
+  --radius-2xl: 12px;
+  --radius-3xl: 16px;
+  --radius-pill: 50px;
+  --radius-round: 50%;
+
+  /* ---------- Box Shadows ---------- */
+  --shadow-header: 0 2px 10px rgba(0, 0, 0, 0.05);
+  --shadow-sm: 0 4px 10px rgba(0, 0, 0, 0.03);
+  --shadow-badge: 0 4px 15px rgba(0, 0, 0, 0.04);
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.015);
+  --shadow-card-hover: 0 15px 35px rgba(0, 0, 0, 0.04);
+  --shadow-bar: 0 8px 30px rgba(0, 0, 0, 0.02);
+  --shadow-float: 0 10px 30px rgba(0, 0, 0, 0.08);
+  --shadow-primary-soft: 0 10px 25px rgba(204, 0, 0, 0.15);
+
+  /* ---------- Transitions ---------- */
+  --transition: 0.3s ease;
+  --transition-fast: 0.2s ease;
+  --transition-slow: 0.4s ease;
+
+  /* ---------- Spacing Scale ---------- */
+  --space-xs: 8px;
+  --space-sm: 15px;
+  --space-md: 20px;
+  --space-lg: 30px;
+  --space-xl: 60px;
+  --space-2xl: 100px;
+
+  /* ---------- Layout ---------- */
+  --container-width: 1280px;
+  --section-padding-x: 4%;
+
+  /* ---------- Z-Index Scale ---------- */
+  --z-header: 1000;
+  --z-hamburger: 1010;
+}

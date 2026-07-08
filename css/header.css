@@ -1,0 +1,209 @@
+/* ==========================================================================
+   HEADER.CSS
+   Site-wide header: logo, desktop nav, mobile hamburger drawer.
+   Loaded on every page via components/header.html + component-loader.js.
+   ========================================================================== */
+
+/* --- Header Outer Wrapper --- */
+.site-header {
+    background-color: var(--white);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: var(--z-header);
+    width: 100%;
+}
+
+.header-container {
+   
+    
+    padding: 15px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* --- Logo Styling Match --- */
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Mocking the icon design seen in image_d05b01.png */
+.cube-icon {
+    width: 38px;
+    height: 38px;
+    background: linear-gradient(135deg, var(--black) 50%, var(--primary-alt) 50%);
+    position: relative;
+    transform: rotate(45deg);
+    border-radius: 4px;
+}
+.cube-icon::before {
+    content: '';
+    position: absolute;
+    inset: 6px;
+    background-color: var(--white);
+    border-radius: 2px;
+}
+
+.logo-text h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+    color: var(--text-primary);
+    line-height: 1;
+}
+
+.logo-text h2 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--text-primary);
+    line-height: 1.1;
+}
+
+.logo-sub {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: var(--primary-alt);
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-top: 2px;
+}
+
+/* --- Desktop Nav Links --- */
+.nav-menu ul {
+    display: flex;
+    list-style: none;
+    gap: 24px;
+}
+
+.nav-menu ul li a {
+    text-decoration: none;
+    color: var(--text-dark-alt);
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: color 0.2s ease;
+    position: relative;
+    padding: 8px 0;
+}
+
+.nav-menu ul li a:hover,
+.nav-menu ul li a.active {
+    color: var(--primary-alt);
+}
+
+/* Red active bar indicator below 'Home' */
+.nav-menu ul li a.active::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 15%;
+    width: 70%;
+    height: 2px;
+    background-color: var(--primary-alt);
+}
+
+/* --- Call To Action Button --- */
+.header-action {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+
+
+/* --- Hamburger Menu Button --- */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 26px;
+    height: 19px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    z-index: var(--z-hamburger);
+}
+
+.hamburger .bar {
+    width: 100%;
+    height: 2.5px;
+    background-color: var(--black);
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+/* --- Responsive Media Queries --- */
+
+/* Switches to Mobile Navigation on Viewports below 1100px */
+@media (max-width: 1100px) {
+    .hamburger {
+        display: flex;
+    }
+
+    /* Transform menu list into dynamic vertical drawer overlay */
+    .nav-menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 280px;
+        height: 100vh;
+        background-color: var(--white);
+        box-shadow: -5px 0 15px rgba(0,0,0,0.05);
+        padding: 90px 40px;
+        transition: right 0.4s ease;
+    }
+
+    .nav-menu.open {
+        right: 0;
+    }
+
+    .nav-menu ul {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-menu ul li a {
+        font-size: 1.1rem;
+        display: block;
+    }
+
+    .nav-menu ul li a.active::after {
+        left: 0;
+        width: 40px;
+        bottom: 0;
+    }
+
+    /* Hamburger Animation to 'X' */
+    .hamburger.active .bar:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+        background-color: var(--primary-alt);
+    }
+    .hamburger.active .bar:nth-child(2) {
+        opacity: 0;
+    }
+    .hamburger.active .bar:nth-child(3) {
+        transform: translateY(-8.5px) rotate(-45deg);
+        background-color: var(--primary-alt);
+    }
+}
+
+/* Tweaks for small mobile width adjustments */
+@media (max-width: 500px) {
+    .header-container {
+        padding: 12px 15px;
+    }
+    
+    .cta-btn {
+        padding: 8px 14px;
+        font-size: 0.8rem;
+    }
+    
+    .logo-text h1 { font-size: 0.85rem; }
+    .logo-text h2 { font-size: 0.8rem; }
+    .logo-sub { font-size: 0.7rem; }
+    .cube-icon { width: 32px; height: 32px; }
+}
+

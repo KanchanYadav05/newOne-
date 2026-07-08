@@ -1,0 +1,184 @@
+/* ==========================================================================
+   BUTTONS.CSS
+   Every button/CTA style used across the site, in one place. Each class
+   below is used verbatim in the page HTML (no visual changes were made
+   during extraction — these rules were moved here from their original
+   section stylesheets, not rewritten).
+   ========================================================================== */
+
+.cta-btn {
+    background-color: var(--primary-header-btn);
+    color: var(--white);
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 6px;
+    font-size: 0.88rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: background-color 0.2s ease;
+    white-space: nowrap;
+}
+
+.cta-btn:hover {
+    background-color: var(--primary-alt-hover);
+}.btn-primary {
+    background-color: var(--primary);
+    color: var(--white);
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 6px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: background 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-dark);
+}
+
+.btn-secondary {
+    background-color: var(--white);
+    color: var(--text-heading-alt);
+    text-decoration: none;
+    padding: 14px 24px;
+    border-radius: 6px;
+    font-weight: 500;
+    border: 1px solid var(--border-strong);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s;
+}
+
+.btn-secondary:hover {
+    background-color: var(--bg-hover-light);
+    border-color: var(--border-hover);
+}
+
+.play-icon {
+    color: var(--primary);
+    font-size: 12px;
+}
+
+.btn-services-quote {
+    background-color: var(--primary);
+    color: var(--white);
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 14px;
+    display: inline-block;
+    transition: background-color 0.3s;
+}
+
+.btn-services-quote:hover {
+    background-color: var(--primary-dark);
+}
+
+.btn-process-quote {
+    background-color: var(--primary);
+    color: var(--white);
+    text-decoration: none;
+    padding: 14px 24px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 14px;
+    display: inline-block;
+    transition: background-color 0.3s;
+    white-space: nowrap;
+}
+
+.btn-process-quote:hover {
+    background-color: var(--primary-dark);
+}
+
+.btn-price-outline {
+    display: block;
+    text-align: center;
+    border: 1px solid var(--primary);
+    color: var(--primary);
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 14px;
+    margin-top: auto;
+    transition: all 0.3s ease;
+}
+
+.btn-price-outline:hover {
+    background-color: var(--primary);
+    color: var(--white);
+}
+
+.btn-price-solid {
+    display: block;
+    text-align: center;
+    background-color: var(--primary);
+    color: var(--white);
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 14px;
+    margin-top: auto;
+    transition: background-color 0.3s ease;
+}
+
+.btn-price-solid:hover {
+    background-color: var(--primary-dark);
+}
+
+.btn-submit-form {
+    background-color: var(--primary);
+    color: var(--white);
+    border: none;
+    border-radius: 8px;
+    padding: 15px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: background-color 0.2s;
+    margin-top: 10px;
+}
+
+.btn-submit-form:hover {
+    background-color: var(--primary-dark);
+}
+
+.btn-submit-form span {
+    font-size: 12px;
+}
+
+.btn-faq-contact {
+    display: inline-block; border: 1px solid var(--primary); color: var(--primary);
+    padding: 10px 22px; border-radius: 6px; text-decoration: none;
+    font-weight: 600; font-size: 13.5px; transition: 0.2s;
+}
+
+.btn-faq-contact:hover { background: var(--primary); color: var(--white); }
+
+.btn-strip-quote {
+    background-color: var(--white);
+    color: var(--primary);
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+    transition: opacity 0.2s;
+}
+
+.btn-strip-quote:hover {
+    opacity: 0.9;
+}

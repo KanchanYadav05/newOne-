@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Websynation | Powerful Websites. Smart Solutions. Real Business Growth.</title>
+  <meta name="description" content="We design and develop high-performing websites and digital solutions that help UK businesses attract, engage, and grow online." />
+
+  <!-- FontAwesome (icons used in header & footer) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <!-- ===== Global stylesheets (load order matters: tokens/base first, components next, page-specific last) ===== -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/fonts.css" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/common.css" />
+  <link rel="stylesheet" href="css/buttons.css" />
+  <link rel="stylesheet" href="css/cards.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/header.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <!-- ===== Page-specific stylesheet (Home only) ===== -->
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body>
+
+  <!-- Header component, injected by component-loader.js -->
+  <div id="header"></div>
+
+  <main>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero-section" id="hero">
+      <div class="hero-container">
+        <!-- Left Content Area -->
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            WEB DESIGN & DEVELOPMENT SERVICES FOR UK BUSINESSES
+          </div>
+
+          <h1 class="hero-title">
+            Powerful Websites.<br />
+            Smart Solutions.<br />
+            <span class="text-red">Real Business Growth.</span>
+          </h1>
+
+          <p class="hero-desc">
+            We design and develop high-performing websites and digital
+            solutions that help UK businesses attract, engage, and grow
+            online.
+          </p>
+
+          <div class="hero-actions">
+            <a href="contact.html" class="btn-primary">
+              Get a Free Quote <span class="arrow">&rarr;</span>
+            </a>
+            <a href="#" class="btn-secondary">
+              <span class="play-icon">&#9654;</span> Watch Our Video
+            </a>
+          </div>
+
+          <div class="hero-features">
+            <div class="feature-item">
+              <span class="feature-icon">&#128101;</span>
+              <div><strong>UK Business</strong><br />Focused</div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">&#128737;</span>
+              <div><strong>10+ Years</strong><br />of Experience</div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">&#128101;</span>
+              <div><strong>Dedicated</strong><br />Support</div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">&#128640;</span>
+              <div><strong>Results That</strong><br />Matter</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual Area -->
+        <div class="hero-visual">
+          <div class="image-wrapper">
+            <img
+              src="assets/images/hero.png"
+              alt="Digital WebSynation Hero Graphics"
+              class="main-hero-img"
+            />
+
+            <!-- <div class="floating-badge badge-top-right">
+              <div class="f-badge-icon">&#128100;</div>
+              <div>
+                <strong>Modern Design</strong><br /><small>that converts</small>
+              </div>
+            </div> -->
+            <!-- <div class="floating-badge badge-mid-right">
+              <div class="f-badge-icon">&lt;/&gt;</div>
+              <div>
+                <strong>Clean Code</strong><br /><small>Scalable & Secure</small>
+              </div>
+            </div> -->
+            <!-- <div class="floating-badge badge-bottom-right">
+              <div class="f-badge-icon">&#128200;</div>
+              <div>
+                <strong>Growth Focused</strong><br /><small>Results Driven</small>
+              </div>
+            </div> -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Partner Logos Bar -->
+      <div class="partners-bar">
+        <div class="partners-title">
+          TRUSTED BY BUSINESSES<br />ACROSS THE UK
+        </div>
+        <div class="logos-grid">
+          <div class="partner-logo"><strong>LONDON</strong> <small>PROPERTY GROUP</small></div>
+          <div class="partner-logo"><strong>NORTHSHORE</strong> <small>CONSULTING</small></div>
+          <div class="partner-logo"><strong>BRIGHTWAY</strong> <small>SOLUTIONS</small></div>
+          <div class="partner-logo"><strong>PRESTIGE</strong> <small>INTERIORS</small></div>
+          <div class="partner-logo"><strong>SUMMIT</strong> <small>FINANCIAL</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES SECTION ================= -->
+    <section class="services-section" id="services">
+      <div class="services-container">
+        <div class="services-header">
+          <div class="services-badge"><span class="badge-icon">&#128188;</span> OUR SERVICES</div>
+          <h2 class="services-title">Digital Solutions <span class="text-red">That Drive Results</span></h2>
+          <p class="services-subtitle">
+            From stunning websites to powerful digital experiences, we provide end-to-end
+            solutions tailored to help your business grow online.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="card-header-block">
+              <div class="card-icon-box"><span class="card-icon">&#128187;</span></div>
+              <h3 class="card-title">Website Design & Development</h3>
+            </div>
+            <p class="card-desc">We create visually stunning, responsive, and high-performing websites that represent your brand and drive conversions.</p>
+            <a href="#contact" class="card-link">Learn More <span class="link-arrow">&rarr;</span></a>
+          </div>
+
+          <div class="service-card">
+            <div class="card-header-block">
+              <div class="card-icon-box"><span class="card-icon">&#128722;</span></div>
+              <h3 class="card-title">eCommerce<br />Solutions</h3>
+            </div>
+            <p class="card-desc">Custom eCommerce websites that deliver seamless shopping experiences and help you sell more online.</p>
+            <a href="#contact" class="card-link">Learn More <span class="link-arrow">&rarr;</span></a>
+          </div>
+
+          <div class="service-card">
+            <div class="card-header-block">
+              <div class="card-icon-box"><span class="card-icon">&#128196;</span></div>
+              <h3 class="card-title">CMS Development</h3>
+            </div>
+            <p class="card-desc">Easy to manage websites with powerful CMS platforms like WordPress, Shopify, and more.</p>
+            <a href="#contact" class="card-link">Learn More <span class="link-arrow">&rarr;</span></a>
+          </div>
+
+          <div class="service-card">
+            <div class="card-header-block">
+              <div class="card-icon-box"><span class="card-icon">&#128241;</span></div>
+              <h3 class="card-title">Responsive<br />Web Design</h3>
+            </div>
+            <p class="card-desc">Mobile-first designs that look perfect on every device and provide the best user experience.</p>
+            <a href="#contact" class="card-link">Learn More <span class="link-arrow">&rarr;</span></a>
+          </div>
+
+          <div class="service-card">
+            <div class="card-header-block">
+              <div class="card-icon-box"><span class="card-icon">&#128200;</span></div>
+              <h3 class="card-title">SEO & Digital Marketing</h3>
+            </div>
+            <p class="card-desc">Boost your online visibility, drive targeted traffic, and grow your business with result-driven strategies.</p>
+            <a href="#contact" class="card-link">Learn More <span class="link-arrow">&rarr;</span></a>
+          </div>
+
+          <div class="service-card">
+            <div class="card-header-block">
+              <div class="card-icon-box"><span class="card-icon">&#127911;</span></div>
+              <h3 class="card-title">Website Maintenance & Support</h3>
+            </div>
+            <p class="card-desc">We keep your website secure, up-to-date, and running smoothly so you can focus on your business.</p>
+            <a href="#contact" class="card-link">Learn More <span class="link-arrow">&rarr;</span></a>
+          </div>
+        </div>
+
+        <!-- Bottom CTA Bar -->
+        <div class="services-cta-bar">
+          <div class="cta-left">
+            <div class="cta-icon-main">&#127911;</div>
+            <div class="cta-text">
+              <h4>Need a Solution for Your Business?</h4>
+              <p>Let's build something amazing together.</p>
+            </div>
+          </div>
+
+          <div class="cta-features">
+            <div class="cta-feat-item">
+              <span class="feat-icon">&#128172;</span>
+              <div><strong>Free Consultation</strong><br /><small>No Obligation</small></div>
+            </div>
+            <div class="cta-feat-item">
+              <span class="feat-icon">&#128197;</span>
+              <div><strong>Timely Delivery</strong><br /><small>On Every Project</small></div>
+            </div>
+            <div class="cta-feat-item">
+              <span class="feat-icon">&#128737;</span>
+              <div><strong>Satisfaction</strong><br /><small>Guaranteed</small></div>
+            </div>
+          </div>
+
+          <div class="cta-right">
+            <a href="#contact" class="btn-services-quote">Get Your Free Quote &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROCESS SECTION ("How It Works") ================= -->
+    <section class="process-section" id="process">
+      <div class="process-container">
+        <div class="process-header">
+          <div class="process-badge"><span class="process-badge-icon">&#128640;</span> OUR PROCESS</div>
+          <h2 class="process-title">Our Simple Process. <span class="text-red">Powerful Results.</span></h2>
+          <p class="process-subtitle">
+            We follow a proven process to deliver digital solutions that
+            meet your goals and exceed your expectations.
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-card">
+            <div class="step-number">01</div>
+            <div class="process-icon-box"><span class="process-icon">&#128172;</span></div>
+            <h3 class="step-title">Discover<br />& Understand</h3>
+            <p class="step-desc">We learn about your business, goals, and target audience to create a clear project roadmap.</p>
+          </div>
+
+          <div class="process-card">
+            <div class="step-number">02</div>
+            <div class="process-icon-box"><span class="process-icon">&#128221;</span></div>
+            <h3 class="step-title">Plan<br />& Strategy</h3>
+            <p class="step-desc">Our team creates a tailored strategy and plan to ensure the right solution for your needs.</p>
+          </div>
+
+          <div class="process-card">
+            <div class="step-number">03</div>
+            <div class="process-icon-box"><span class="process-icon">&lt;/&gt;</span></div>
+            <h3 class="step-title">Design<br />& Develop</h3>
+            <p class="step-desc">We design, build, and test your website with clean code and modern technologies.</p>
+          </div>
+
+          <div class="process-card">
+            <div class="step-number">04</div>
+            <div class="process-icon-box"><span class="process-icon">&#9989;</span></div>
+            <h3 class="step-title">Review<br />& Refine</h3>
+            <p class="step-desc">We review the work together and make refinements to ensure everything is perfect.</p>
+          </div>
+
+          <div class="process-card">
+            <div class="step-number">05</div>
+            <div class="process-icon-box"><span class="process-icon">&#128640;</span></div>
+            <h3 class="step-title">Launch<br />& Support</h3>
+            <p class="step-desc">We launch your website and provide ongoing support to help your business grow.</p>
+          </div>
+        </div>
+
+        <div class="process-impact-bar">
+          <div class="impact-left">
+            <div class="impact-logo-box"><div class="mini-logo-shape"></div></div>
+            <div class="impact-text">
+              <h4>From Idea to Impact – We've Got You Covered.</h4>
+              <p>Partner with us and experience a smooth journey from start to success.</p>
+            </div>
+          </div>
+
+          <div class="impact-features">
+            <div class="impact-feat-item">
+              <span class="feat-dot-icon">&#128101;</span>
+              <div><strong>Client Focused</strong><br /><small>Your success is our priority.</small></div>
+            </div>
+            <div class="impact-feat-item">
+              <span class="feat-dot-icon">&#128737;</span>
+              <div><strong>Transparent Process</strong><br /><small>Clear communication at every step.</small></div>
+            </div>
+            <div class="impact-feat-item">
+              <span class="feat-dot-icon">&#127919;</span>
+              <div><strong>Results Driven</strong><br /><small>We deliver solutions that make an impact.</small></div>
+            </div>
+          </div>
+
+          <div class="impact-right">
+            <a href="#contact" class="btn-process-quote">Get Your Free Quote &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PRICING SECTION ================= -->
+    <section class="pricing-section" id="pricing">
+      <div class="pricing-container">
+        <div class="pricing-header">
+          <div class="pricing-badge"><span class="badge-icon">&#127991;</span> PRICING PLANS</div>
+          <h2 class="pricing-title">Simple Pricing. <span class="text-red">Maximum Value.</span></h2>
+          <p class="pricing-subtitle">
+            Transparent pricing. No hidden costs. Choose the perfect plan for your business
+            and let's build something amazing together.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="price-card">
+            <div class="price-card-header">
+              <div class="plan-icon">&#128142;</div>
+              <h3 class="plan-name">Basic</h3>
+              <p class="plan-target">Perfect for startups and small businesses</p>
+            </div>
+            <div class="plan-cost"><span class="currency">&pound;</span>499 <span class="duration">/ one-time</span></div>
+            <ul class="plan-features">
+              <li><span class="check-icon">&#10004;</span> 5 Pages Website</li>
+              <li><span class="check-icon">&#10004;</span> Responsive Design</li>
+              <li><span class="check-icon">&#10004;</span> Basic SEO Setup</li>
+              <li><span class="check-icon">&#10004;</span> Contact Form</li>
+              <li><span class="check-icon">&#10004;</span> Social Media Integration</li>
+              <li><span class="check-icon">&#10004;</span> 1 Round of Revisions</li>
+              <li><span class="check-icon">&#10004;</span> 7 Days Support</li>
+            </ul>
+            <a href="#contact" class="btn-price-outline">Get Started &rarr;</a>
+          </div>
+
+          <div class="price-card featured">
+            <div class="popular-tag">MOST POPULAR</div>
+            <div class="price-card-header">
+              <div class="plan-icon">&#128200;</div>
+              <h3 class="plan-name">Growth</h3>
+              <p class="plan-target">Ideal for growing businesses</p>
+            </div>
+            <div class="plan-cost text-red"><span class="currency">&pound;</span>899 <span class="duration">/ one-time</span></div>
+            <ul class="plan-features">
+              <li><span class="check-icon">&#10004;</span> Up to 10 Pages Website</li>
+              <li><span class="check-icon">&#10004;</span> Custom Design</li>
+              <li><span class="check-icon">&#10004;</span> Advanced SEO Setup</li>
+              <li><span class="check-icon">&#10004;</span> CMS (Easy to Manage)</li>
+              <li><span class="check-icon">&#10004;</span> Blog / News Section</li>
+              <li><span class="check-icon">&#10004;</span> Speed Optimization</li>
+              <li><span class="check-icon">&#10004;</span> 2 Rounds of Revisions</li>
+              <li><span class="check-icon">&#10004;</span> 15 Days Support</li>
+            </ul>
+            <a href="#contact" class="btn-price-solid">Get Started &rarr;</a>
+          </div>
+
+          <div class="price-card">
+            <div class="price-card-header">
+              <div class="plan-icon">&#128142;</div>
+              <h3 class="plan-name">Premium</h3>
+              <p class="plan-target">For established businesses & enterprises</p>
+            </div>
+            <div class="plan-cost"><span class="currency">&pound;</span>1,499 <span class="duration">/ one-time</span></div>
+            <ul class="plan-features">
+              <li><span class="check-icon">&#10004;</span> Up to 20 Pages Website</li>
+              <li><span class="check-icon">&#10004;</span> Premium Custom Design</li>
+              <li><span class="check-icon">&#10004;</span> Advanced SEO & Analytics</li>
+              <li><span class="check-icon">&#10004;</span> CMS + Training</li>
+              <li><span class="check-icon">&#10004;</span> E-commerce Functionality</li>
+              <li><span class="check-icon">&#10004;</span> Priority Support</li>
+              <li><span class="check-icon">&#10004;</span> 3 Rounds of Revisions</li>
+              <li><span class="check-icon">&#10004;</span> 30 Days Support</li>
+            </ul>
+            <a href="#contact" class="btn-price-outline">Get Started &rarr;</a>
+          </div>
+        </div>
+
+        <div class="pricing-trust-bar">
+          <div class="trust-features-grid">
+            <div class="trust-item">
+              <span class="trust-icon">&#128737;</span>
+              <div><strong>No Hidden Costs</strong><br /><small>What you see is what you pay.</small></div>
+            </div>
+            <div class="trust-item">
+              <span class="trust-icon">&#128472;</span>
+              <div><strong>Flexible Solutions</strong><br /><small>Scalable solutions that grow with you.</small></div>
+            </div>
+            <div class="trust-item">
+              <span class="trust-icon">&#127911;</span>
+              <div><strong>Dedicated Support</strong><br /><small>We're here to help you succeed.</small></div>
+            </div>
+            <div class="trust-item">
+              <span class="trust-icon">&#128274;</span>
+              <div><strong>Secure & Reliable</strong><br /><small>Built with security and performance.</small></div>
+            </div>
+          </div>
+
+          <div class="custom-solution-banner">
+            <span class="calendar-icon">&#128197;</span>
+            <div class="custom-text">
+              <h4>Need a Custom Solution?</h4>
+              <p>Let's discuss your project</p>
+              <a href="contact.html" class="custom-link">Schedule a Free Consultation &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pricing-footer-guarantee">
+          <span><span class="shield-icon">&#9989;</span> 100% Satisfaction Guarantee</span>
+          <span class="divider">|</span>
+          <span>Money Back Guarantee</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WHY US SECTION ("Trust") ================= -->
+    <section class="why-us-section" id="why-us">
+      <div class="why-us-container">
+        <div class="why-us-info">
+          <div class="why-us-badge"><span class="badge-icon">&#10004;</span> WHY BUSINESSES TRUST US</div>
+          <h2 class="why-us-title">Your Growth.<br /><span class="text-red">Our Commitment.</span></h2>
+          <p class="why-us-desc">
+            We combine creativity, technology, and strategy to deliver digital solutions
+            that help UK businesses stand out and stay ahead of the competition.
+          </p>
+
+          <div class="stats-grid">
+            <div class="stat-item">
+              <span class="stat-icon">&#128188;</span>
+              <div class="stat-number">150+</div>
+              <p class="stat-text">Projects Completed<br /><small>Across UK Industries</small></p>
+            </div>
+            <div class="stat-item">
+              <span class="stat-icon">&#128522;</span>
+              <div class="stat-number">98%</div>
+              <p class="stat-text">Client Satisfaction<br /><small>Based on Feedback</small></p>
+            </div>
+            <div class="stat-item">
+              <span class="stat-icon">&#127942;</span>
+              <div class="stat-number">10+</div>
+              <p class="stat-text">Years of Experience<br /><small>Delivering Excellence</small></p>
+            </div>
+            <div class="stat-item">
+              <span class="stat-icon">&#127911;</span>
+              <div class="stat-number">5★</div>
+              <p class="stat-text">Support & Service<br /><small>We're Here, Always</small></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-box">
+            <div class="f-icon-wrap">&#127969;</div>
+            <h3 class="f-title">UK-Focused Approach</h3>
+            <p class="f-desc">We understand the UK market, audience, and trends to build solutions that truly connect.</p>
+          </div>
+
+          <div class="feature-box">
+            <div class="f-icon-wrap">&#128161;</div>
+            <h3 class="f-title">Custom Solutions</h3>
+            <p class="f-desc">Every business is unique. We create custom websites and solutions tailored to your specific goals.</p>
+          </div>
+
+          <div class="feature-box">
+            <div class="f-icon-wrap">&#128737;</div>
+            <h3 class="f-title">Quality & Security</h3>
+            <p class="f-desc">We follow best practices to ensure your website is fast, secure, and built for long-term success.</p>
+          </div>
+
+          <div class="feature-box">
+            <div class="f-icon-wrap">&#128338;</div>
+            <h3 class="f-title">On-Time Delivery</h3>
+            <p class="f-desc">We value your time. Our team delivers projects on time, every time.</p>
+          </div>
+
+          <div class="feature-box">
+            <div class="f-icon-wrap">&#127911;</div>
+            <h3 class="f-title">Reliable Support</h3>
+            <p class="f-desc">Our support doesn't end at launch. We're here to help you grow, always.</p>
+          </div>
+
+          <div class="feature-box">
+            <div class="f-icon-wrap">&#128200;</div>
+            <h3 class="f-title">Results That Matter</h3>
+            <p class="f-desc">We focus on measurable outcomes that help your business grow.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="why-us-partners">
+        <div class="partner-intro">
+          <strong>TRUSTED BY BUSINESSES<br />ACROSS THE UK</strong>
+          <p>We're proud to partner with amazing businesses.</p>
+        </div>
+        <div class="partner-logos-container">
+          <span class="p-logo"><strong>LONDON</strong> PROPERTY GROUP</span>
+          <span class="p-logo"><strong>NORTHSHORE</strong> CONSULTING</span>
+          <span class="p-logo"><strong>BRIGHTWAY</strong> SOLUTIONS</span>
+          <span class="p-logo"><strong>PRESTIGE</strong> INTERIORS</span>
+          <span class="p-logo"><strong>SUMMIT</strong> FINANCIAL</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section class="contact-section" id="contact">
+      <div class="contact-container">
+        <div class="contact-info-side">
+          <div class="contact-badge"><span class="badge-icon">&#10148;</span> LET'S WORK TOGETHER</div>
+          <h2 class="contact-title">Ready to Grow<br /><span class="text-red">Your Business Online?</span></h2>
+          <p class="contact-desc">
+            Let's build a website or digital solution that not only looks great but also delivers real results for your business.
+          </p>
+
+          <div class="trust-points">
+            <div class="point-item">
+              <div class="point-icon-box">&#128640;</div>
+              <div class="point-text">
+                <strong>Results Driven Solutions</strong>
+                <p>We focus on strategies that drive growth and deliver measurable results.</p>
+              </div>
+            </div>
+            <div class="point-item">
+              <div class="point-icon-box">&#128101;</div>
+              <div class="point-text">
+                <strong>UK Focus, Global Expertise</strong>
+                <p>We understand the UK market and deliver world-class solutions from our expert team.</p>
+              </div>
+            </div>
+            <div class="point-item">
+              <div class="point-icon-box">&#9989;</div>
+              <div class="point-text">
+                <strong>Trusted by Businesses</strong>
+                <p>Proven track record of success with businesses across the UK.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="call-info-box">
+            <div class="call-icon">&#128222;</div>
+            <div class="call-details">
+              <span class="call-label">Prefer to talk?</span>
+              <a href="tel:+441234567890" class="phone-number">+44 1234 567890</a>
+              <span class="call-time">Mon - Fri: 9:00 AM - 6:00 PM (UK Time)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-side">
+          <div class="form-card">
+            <div class="form-header">
+              <h3>Get Your <span class="text-red">Free Quote</span></h3>
+              <p>Fill out the form and we'll get back to you within 24 hours.</p>
+              <div class="free-arrow-tag">It's Free! <span class="arrow-draw">&#10549;</span></div>
+            </div>
+
+            <form action="#" method="POST" class="quote-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="full-name">Full Name <span class="required">*</span></label>
+                  <div class="input-wrapper">
+                    <span class="input-icon">&#128100;</span>
+                    <input type="text" id="full-name" name="full-name" placeholder="Enter your full name" required />
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="email">Email Address <span class="required">*</span></label>
+                  <div class="input-wrapper">
+                    <span class="input-icon">&#128231;</span>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required />
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="phone">Phone Number</label>
+                  <div class="input-wrapper">
+                    <span class="input-icon">&#128222;</span>
+                    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" />
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="company">Company Name</label>
+                  <div class="input-wrapper">
+                    <span class="input-icon">&#127986;</span>
+                    <input type="text" id="company" name="company" placeholder="Enter your company name" />
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-group full-width">
+                <label for="website">Website (If you have one)</label>
+                <div class="input-wrapper">
+                  <span class="input-icon">&#127104;</span>
+                  <input type="url" id="website" name="website" placeholder="www.yourwebsite.co.uk" />
+                </div>
+              </div>
+
+              <div class="form-group full-width">
+                <label for="interest">What are you interested in? <span class="required">*</span></label>
+                <select id="interest" name="interest" required>
+                  <option value="" disabled selected>Select a service</option>
+                  <option value="web-design">Website Design & Development</option>
+                  <option value="ecommerce">eCommerce Solutions</option>
+                  <option value="seo">SEO & Digital Marketing</option>
+                  <option value="maintenance">Website Maintenance</option>
+                </select>
+              </div>
+
+              <div class="form-group full-width">
+                <label for="project-details">Tell us about your project <span class="required">*</span></label>
+                <textarea id="project-details" name="project-details" rows="4" placeholder="Please share your requirements, goals, and any details that will help us understand your project better." required></textarea>
+              </div>
+
+              <button type="submit" class="btn-submit-form">
+                <span>&#10148;</span> Send My Request
+              </button>
+
+              <div class="form-security-note">
+                <span class="lock-icon">&#128274;</span> Your information is safe with us. We respect your privacy.
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ SECTION ================= -->
+    <section class="faqs-section" id="faq">
+      <div class="faqs-container">
+        <div class="faqs-header">
+          <div class="faqs-badge"><span class="badge-icon">&#128172;</span> FAQS</div>
+          <h2 class="faqs-title">Frequently <span class="text-red">Asked Questions</span></h2>
+          <p class="faqs-subtitle">
+            Find answers to common questions about our services, process, and how we work.
+          </p>
+        </div>
+
+        <div class="faqs-wrapper">
+          <div class="faqs-sidebar">
+            <div class="sidebar-card">
+              <div class="sidebar-icon-box"><span class="side-icon">&#128172;</span></div>
+              <h3>Got Questions?<br /><span class="text-red">We've Got Answers.</span></h3>
+              <p>Can't find the answer you're looking for? Reach out to us and we'll be happy to help!</p>
+              <a href="#contact" class="btn-faq-contact">&#128231; Contact Us</a>
+            </div>
+          </div>
+
+          <div class="faqs-accordion">
+            <div class="accordion-item active">
+              <div class="accordion-header">
+                <span class="faq-number">01</span>
+                <h4 class="faq-question">What services does Digital Websynation offer?</h4>
+                <span class="accordion-arrow">&#10230;</span>
+              </div>
+              <div class="accordion-content">
+                <p>We offer a wide range of digital services including website design and development, eCommerce solutions, CMS development, web applications, SEO, and digital marketing tailored to help your business grow online.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <span class="faq-number">02</span>
+                <h4 class="faq-question">Do you work with businesses only in the UK?</h4>
+                <span class="accordion-arrow">&#10230;</span>
+              </div>
+              <div class="accordion-content">
+                <p>While we are highly focused on helping businesses across the UK establish a powerful local presence, our team has global expertise and works with clients internationally to deliver high-performing digital platforms.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <span class="faq-number">03</span>
+                <h4 class="faq-question">How long does it take to build a website?</h4>
+                <span class="accordion-arrow">&#10230;</span>
+              </div>
+              <div class="accordion-content">
+                <p>The timeline depends on the scope and complexity of the project. A basic startup website can typically take 2-3 weeks, whereas larger eCommerce platforms or custom systems may take 4-8 weeks from discovery to final launch.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <span class="faq-number">04</span>
+                <h4 class="faq-question">Will my website be mobile-friendly and SEO-ready?</h4>
+                <span class="accordion-arrow">&#10230;</span>
+              </div>
+              <div class="accordion-content">
+                <p>Absolutely. Every single digital solution we create is developed using a mobile-first philosophy, ensuring it looks flawless on smartphones, tablets, and desktops. We also include foundational on-page SEO parameters standard with every build.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <span class="faq-number">05</span>
+                <h4 class="faq-question">Do you provide support after the website is launched?</h4>
+                <span class="accordion-arrow">&#10230;</span>
+              </div>
+              <div class="accordion-content">
+                <p>Yes, our partnership doesn't end at launch. We provide dedicated support and flexible website maintenance plans to handle security updates, plugin updates, content edits, and general performance tweaks.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <span class="faq-number">06</span>
+                <h4 class="faq-question">How do we get started?</h4>
+                <span class="accordion-arrow">&#10230;</span>
+              </div>
+              <div class="accordion-content">
+                <p>Getting started is incredibly easy. Simply fill out our contact form or give us a quick call to arrange a completely free, no-obligation strategy consultation. We'll map out a solution suited precisely to your budget and objectives.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS SECTION ================= -->
+    <section class="testimonials-section" id="testimonials">
+      <div class="testimonials-container">
+        <div class="tm-header">
+          <div class="tm-badge"><span class="tm-badge-icon">&#10077;</span> WHAT OUR CLIENTS SAY</div>
+          <h2 class="tm-title">Real Results. <span class="text-red">Real Relationships.</span></h2>
+          <p class="tm-subtitle">
+            We're proud to partner with UK businesses and deliver digital solutions that make a real difference.
+          </p>
+        </div>
+
+        <div class="tm-grid">
+          <div class="tm-card">
+            <div class="quote-mark">&#10077;</div>
+            <p class="tm-feedback">
+              Digital Websynation transformed our outdated website into a modern, fast, and high-converting platform. We've seen a significant increase in leads and sales since the launch.
+            </p>
+            <div class="tm-divider"></div>
+            <div class="tm-profile">
+              <div class="tm-avatar-box">&#128100;</div>
+              <div class="tm-user-info">
+                <h4>James Carter</h4>
+                <p>Managing Director</p>
+                <span class="tm-company text-red">BuildRight Construction</span>
+              </div>
+              <div class="tm-brand-logo"><strong>BuildRight</strong><br /><small>CONSTRUCTION</small></div>
+            </div>
+          </div>
+
+          <div class="tm-card">
+            <div class="quote-mark">&#10077;</div>
+            <p class="tm-feedback">
+              The team at Digital Websynation understood our vision perfectly. Their attention to detail, communication, and technical expertise made the entire process smooth and stress-free.
+            </p>
+            <div class="tm-divider"></div>
+            <div class="tm-profile">
+              <div class="tm-avatar-box">&#128102;</div>
+              <div class="tm-user-info">
+                <h4>Sophie Williams</h4>
+                <p>Founder</p>
+                <span class="tm-company text-red">Luxora Fashion</span>
+              </div>
+              <div class="tm-brand-logo"><strong>LUXORA</strong><br /><small>FASHION</small></div>
+            </div>
+          </div>
+
+          <div class="tm-card">
+            <div class="quote-mark">&#10077;</div>
+            <p class="tm-feedback">
+              Professional, reliable, and results-driven. They delivered a website that not only looks amazing but also performs incredibly well. Highly recommend their services!
+            </p>
+            <div class="tm-divider"></div>
+            <div class="tm-profile">
+              <div class="tm-avatar-box">&#128101;</div>
+              <div class="tm-user-info">
+                <h4>Dr. Michael Turner</h4>
+                <p>Director</p>
+                <span class="tm-company text-red">MediCare Clinic</span>
+              </div>
+              <div class="tm-brand-logo"><strong>MediCare</strong><br /><small>CLINIC</small></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="google-rating-bar">
+          <span class="rating-score"><span class="star-icon-green">&#9733;</span> 4.9</span>
+          <div class="star-rating-row">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <span class="review-count">Based on 120+ reviews</span>
+          <span class="google-text">Google</span>
+        </div>
+
+        <div class="tm-cta-strip">
+          <div class="strip-left-info">
+            <div class="strip-icon-wrap">&#129309;</div>
+            <div class="strip-text">
+              <h4>Trusted by ambitious businesses across the UK.</h4>
+              <p>Long-term partnerships built on trust, quality, and results.</p>
+            </div>
+          </div>
+
+          <div class="strip-logos-row">
+            <span>BuildRight</span>
+            <span>LUXORA</span>
+            <span>MediCare</span>
+            <span>TaskPro</span>
+            <span>BrightWay</span>
+          </div>
+
+          <div class="strip-right-cta">
+            <div class="cta-inner-text">
+              <h5>Ready to achieve real results?</h5>
+              <p>Let's build your success story.</p>
+            </div>
+            <a href="#contact" class="btn-strip-quote">Get Your Free Quote &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer component, injected by component-loader.js -->
+  <div id="footer"></div>
+
+  <!-- ===== Global scripts (component loader must run first) ===== -->
+  <script src="js/component-loader.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/accordion.js"></script>
+  <script src="js/animation.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
